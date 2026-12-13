@@ -1,4 +1,4 @@
 <resources>
     <string name="app_name">Jarvis</string>
-    <string name="wa_accessibility_description">Jarvis sends messages in WhatsApp.</string>
+    <string name="wa_accessibility_description">Jarvis, WhatsApp mesajlarini gonderir.</string>
 </resources>
